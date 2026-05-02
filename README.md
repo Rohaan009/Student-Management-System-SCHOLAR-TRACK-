@@ -1,2 +1,3 @@
-# Student-Management-System-SCHOLAR-TRACK-
+# Student-Management-System-SCHOLAR-TRACK
 A console-based Student Record Management System in C++ with role-based login, file persistence, grade calculation, and section statistics.
+Scholar Track is a console-based Student Record Management System built in C++. It supports two user roles — Students and Admins — each with their own login and feature set. Students can view their profile, subject-wise performance stats, and section-level grade distribution. Admins can add, update, delete, and search records by roll number, section, or grade. All data is persisted to a text file and grades are auto-calculated using a weighted formula across 5 subjects. Built as a Computer Programming course project demonstrating structs, arrays, file I/O, and menu-driven design.
